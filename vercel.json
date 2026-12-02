@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "maful.web.id" }],
+      "destination": "https://maful.id/:path",
+      "permanent": true
+    },
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "www.maful.web.id" }],
+      "destination": "https://maful.id/:path",
+      "permanent": true
+    }
+  ]
+}
